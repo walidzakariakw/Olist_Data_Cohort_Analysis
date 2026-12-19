@@ -19,7 +19,7 @@ Stop doing static cohort analysis. This repository accompanies a tutorial on bui
 ## Tutorial
 
 Watch the full video: 
-[![](https://markdown-videos.deta.dev/youtube/W4rgt4-cCe8&t=24s)](https://youtu.be/W4rgt4-cCe8?si=ZepCot5ts_UNZ3rD)
+[![](https://markdown-videos.deta.dev/youtube/W4rgt4-cCe8?si=ZepCot5ts_UNZ3rD)](https://youtu.be/W4rgt4-cCe8?si=ZepCot5ts_UNZ3rD)
 
 
 ## Topics
