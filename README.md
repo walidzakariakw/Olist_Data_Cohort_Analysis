@@ -2,7 +2,7 @@
 
 Stop doing static cohort analysis. This repository accompanies a tutorial on building a fully dynamic cohort analysis in Excel using the Power stack—no macros and no manual updates.
 
-## Please find the full project repository
+## Please find the full Olist Brazilian E-Commerce project repository
 [Olist_Brazillian_E-Commerce_Analysis_Project](https://github.com/walidzakariakw/Olist_Brazillian_E-Commerce_Analysis_Project)
 
 ## What you’ll learn
